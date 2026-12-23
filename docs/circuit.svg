@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1198 522" width="1198" height="522" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1198" height="522" fill="#ffffff"/>
+<text x="599" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">Line follower wiring</text>
+<rect x="484" y="70" width="230" height="396" rx="10" fill="#0f766e"/>
+<text x="599" y="60" text-anchor="middle" font-size="16" font-weight="700" fill="#0f766e">Arduino Uno</text>
+<rect x="24" y="70" width="270" height="214" rx="8" fill="#f8fafc" stroke="#2563eb" stroke-width="2"/>
+<text x="159" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">L298N driver</text>
+<line x1="294" y1="114" x2="484" y2="114" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="114" r="3.5" fill="#2563eb"/><circle cx="484" cy="114" r="3.5" fill="#fbbf24"/>
+<text x="284" y="118" text-anchor="end" font-size="12.5" fill="#0f172a">ENA</text>
+<text x="494" y="118" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D3</text>
+<line x1="294" y1="140" x2="484" y2="140" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="140" r="3.5" fill="#2563eb"/><circle cx="484" cy="140" r="3.5" fill="#fbbf24"/>
+<text x="284" y="144" text-anchor="end" font-size="12.5" fill="#0f172a">IN1</text>
+<text x="494" y="144" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D9</text>
+<line x1="294" y1="166" x2="484" y2="166" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="166" r="3.5" fill="#2563eb"/><circle cx="484" cy="166" r="3.5" fill="#fbbf24"/>
+<text x="284" y="170" text-anchor="end" font-size="12.5" fill="#0f172a">IN2</text>
+<text x="494" y="170" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D8</text>
+<line x1="294" y1="192" x2="484" y2="192" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="192" r="3.5" fill="#2563eb"/><circle cx="484" cy="192" r="3.5" fill="#fbbf24"/>
+<text x="284" y="196" text-anchor="end" font-size="12.5" fill="#0f172a">ENB</text>
+<text x="494" y="196" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D5</text>
+<line x1="294" y1="218" x2="484" y2="218" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="218" r="3.5" fill="#2563eb"/><circle cx="484" cy="218" r="3.5" fill="#fbbf24"/>
+<text x="284" y="222" text-anchor="end" font-size="12.5" fill="#0f172a">IN3</text>
+<text x="494" y="222" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D7</text>
+<line x1="294" y1="244" x2="484" y2="244" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="244" r="3.5" fill="#2563eb"/><circle cx="484" cy="244" r="3.5" fill="#fbbf24"/>
+<text x="284" y="248" text-anchor="end" font-size="12.5" fill="#0f172a">IN4</text>
+<text x="494" y="248" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D6</text>
+<text x="159" y="276" text-anchor="middle" font-size="11" fill="#475569">ENA side: left motor, ENB side: right</text>
+<rect x="24" y="302" width="270" height="146" rx="8" fill="#f8fafc" stroke="#d97706" stroke-width="2"/>
+<text x="159" y="324" text-anchor="middle" font-size="14" font-weight="700" fill="#d97706">HC-SR04</text>
+<line x1="294" y1="346" x2="484" y2="346" stroke="#d97706" stroke-width="2"/>
+<circle cx="294" cy="346" r="3.5" fill="#d97706"/><circle cx="484" cy="346" r="3.5" fill="#fbbf24"/>
+<text x="284" y="350" text-anchor="end" font-size="12.5" fill="#0f172a">TRIG</text>
+<text x="494" y="350" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D11</text>
+<line x1="294" y1="372" x2="484" y2="372" stroke="#d97706" stroke-width="2"/>
+<circle cx="294" cy="372" r="3.5" fill="#d97706"/><circle cx="484" cy="372" r="3.5" fill="#fbbf24"/>
+<text x="284" y="376" text-anchor="end" font-size="12.5" fill="#0f172a">ECHO</text>
+<text x="494" y="376" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D10</text>
+<line x1="294" y1="398" x2="484" y2="398" stroke="#d97706" stroke-width="2"/>
+<circle cx="294" cy="398" r="3.5" fill="#d97706"/><circle cx="484" cy="398" r="3.5" fill="#fbbf24"/>
+<text x="284" y="402" text-anchor="end" font-size="12.5" fill="#0f172a">VCC</text>
+<text x="494" y="402" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">5V</text>
+<line x1="294" y1="424" x2="484" y2="424" stroke="#d97706" stroke-width="2"/>
+<circle cx="294" cy="424" r="3.5" fill="#d97706"/><circle cx="484" cy="424" r="3.5" fill="#fbbf24"/>
+<text x="284" y="428" text-anchor="end" font-size="12.5" fill="#0f172a">GND</text>
+<text x="494" y="428" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">GND</text>
+<rect x="904" y="70" width="270" height="224" rx="8" fill="#f8fafc" stroke="#16a34a" stroke-width="2"/>
+<text x="1039" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#16a34a">IR array (5 sensors)</text>
+<line x1="904" y1="114" x2="714" y2="114" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="114" r="3.5" fill="#16a34a"/><circle cx="714" cy="114" r="3.5" fill="#fbbf24"/>
+<text x="914" y="118" text-anchor="start" font-size="12.5" fill="#0f172a">S1 (leftmost)</text>
+<text x="704" y="118" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">A4</text>
+<line x1="904" y1="140" x2="714" y2="140" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="140" r="3.5" fill="#16a34a"/><circle cx="714" cy="140" r="3.5" fill="#fbbf24"/>
+<text x="914" y="144" text-anchor="start" font-size="12.5" fill="#0f172a">S2</text>
+<text x="704" y="144" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">A3</text>
+<line x1="904" y1="166" x2="714" y2="166" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="166" r="3.5" fill="#16a34a"/><circle cx="714" cy="166" r="3.5" fill="#fbbf24"/>
+<text x="914" y="170" text-anchor="start" font-size="12.5" fill="#0f172a">S3</text>
+<text x="704" y="170" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">A2</text>
+<line x1="904" y1="192" x2="714" y2="192" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="192" r="3.5" fill="#16a34a"/><circle cx="714" cy="192" r="3.5" fill="#fbbf24"/>
+<text x="914" y="196" text-anchor="start" font-size="12.5" fill="#0f172a">S4</text>
+<text x="704" y="196" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">A1</text>
+<line x1="904" y1="218" x2="714" y2="218" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="218" r="3.5" fill="#16a34a"/><circle cx="714" cy="218" r="3.5" fill="#fbbf24"/>
+<text x="914" y="222" text-anchor="start" font-size="12.5" fill="#0f172a">S5 (rightmost)</text>
+<text x="704" y="222" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">A0</text>
+<line x1="904" y1="244" x2="714" y2="244" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="244" r="3.5" fill="#16a34a"/><circle cx="714" cy="244" r="3.5" fill="#fbbf24"/>
+<text x="914" y="248" text-anchor="start" font-size="12.5" fill="#0f172a">VCC</text>
+<text x="704" y="248" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">5V</text>
+<line x1="904" y1="270" x2="714" y2="270" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="270" r="3.5" fill="#16a34a"/><circle cx="714" cy="270" r="3.5" fill="#fbbf24"/>
+<text x="914" y="274" text-anchor="start" font-size="12.5" fill="#0f172a">GND</text>
+<text x="704" y="274" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">GND</text>
+<text x="599" y="502" text-anchor="middle" font-size="12.5" fill="#b91c1c">Battery → L298N; L298N 5V → Arduino; common GND.</text>
+</svg>
